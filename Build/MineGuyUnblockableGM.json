@@ -1,0 +1,17 @@
+{
+"companyName": "Poison Games",
+"productName": "MineGuy: Unblockable",
+"productVersion": "1.0",
+"dataUrl": "MineGuyUnblockableGM.data.unityweb",
+"wasmCodeUrl": "MineGuyUnblockableGM.wasm.code.unityweb",
+"wasmFrameworkUrl": "MineGuyUnblockableGM.wasm.framework.unityweb",
+"graphicsAPI": ["WebGL 2.0","WebGL 1.0"],
+"webglContextAttributes": {"preserveDrawingBuffer": false},
+"backgroundUrl": "MineGuyUnblockableGM.jpg",
+"splashScreenStyle": "Dark",
+"backgroundColor": "#FFFFFF",
+"cacheControl": {"default": "must-revalidate"},
+"developmentBuild": false,
+"multithreading": false,
+"unityVersion": "2019.4.8f1"
+}
